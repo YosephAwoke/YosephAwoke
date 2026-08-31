@@ -4,8 +4,9 @@
 </p>
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/yosephawoke/"><img src="https://img.shields.io/badge/LinkedIn-YosephAwoke-blue?logo=linkedin&logoColor=white&style=for-the-badge"></a>
-  <a href="mailto:yosephawoke8@gmail.com"><img src="https://img.shields.io/badge/Email-yosephawoke8@gmail.com-58a6ff?logo=gmail&logoColor=white&style=for-the-badge"></a>
+  <a href="https://yoseph-dev.vercel.app/" target="_blank"><img src="https://img.shields.io/badge/Portfolio-yoseph--dev.vercel.app-000000?style=for-the-badge&logo=vercel&logoColor=white"></a>
+  <a href="https://www.linkedin.com/in/yosephawoke/" target="_blank"><img src="https://img.shields.io/badge/LinkedIn-YosephAwoke-blue?style=for-the-badge&logo=linkedin&logoColor=white"></a>
+  <a href="mailto:yosephawoke8@gmail.com"><img src="https://img.shields.io/badge/Email-yosephawoke8%40gmail.com-58a6ff?style=for-the-badge&logo=gmail&logoColor=white"></a>
 </p>
 
 ---
@@ -16,6 +17,7 @@ I'm Yoseph Awoke, a passionate Full-Stack Developer with a strong interest in AI
 I have hands-on experience building robust MERN stack applications and solving challenging problems with Python.
 I love blending technology and creativity to deliver impactful solutions.
 
+- 🌐 Check out my personal website: [yoseph-dev.vercel.app](https://yoseph-dev.vercel.app/)
 - 🌟 Open to collaborating on innovative projects
 - 🎓 Always eager to learn and explore new domains
 
@@ -37,8 +39,9 @@ I love blending technology and creativity to deliver impactful solutions.
 
 ## 📫 Contact
 
-- <a href="https://www.linkedin.com/in/yosephawoke/" target="_blank"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-YosephAwoke-blue?logo=linkedin&logoColor=white&style=flat-square" /></a>
-- <a href="mailto:yosephawoke8@gmail.com" target="_blank"><img alt="Email" src="https://img.shields.io/badge/Email-yosephawoke8@gmail.com-58a6ff?logo=gmail&logoColor=white&style=flat-square" /></a>
+- <a href="https://yoseph-dev.vercel.app/" target="_blank"><img alt="Portfolio" src="https://img.shields.io/badge/Portfolio-yoseph--dev.vercel.app-000000?style=flat-square&logo=vercel&logoColor=white" /></a>
+- <a href="https://www.linkedin.com/in/yosephawoke/" target="_blank"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-YosephAwoke-blue?style=flat-square&logo=linkedin&logoColor=white" /></a>
+- <a href="mailto:yosephawoke8@gmail.com" target="_blank"><img alt="Email" src="https://img.shields.io/badge/Email-yosephawoke8%40gmail.com-58a6ff?style=flat-square&logo=gmail&logoColor=white" /></a>
 
 ---
 
